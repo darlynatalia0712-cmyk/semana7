@@ -1,0 +1,13 @@
+Ejemplo 1:
+{
+  "tipo": "Movilidad",
+  "descripcion": "Semáforo averiado en una intersección 
+  principal, generando congestión vehicular."
+}
+
+Ejemplo 2:
+{
+  "tipo": "Espacio público",
+  "descripcion": "El parque del barrio presenta daños en los 
+  juegos infantiles y requiere mantenimiento."
+}

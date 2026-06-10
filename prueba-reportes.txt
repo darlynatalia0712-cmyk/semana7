@@ -1,0 +1,8 @@
+Cuando se envía un reporte mediante la ruta POST /reportes, la 
+información se almacena temporalmente en el array llamado 
+reportes. Al consultar la ruta GET /reportes, el servidor
+devuelve la lista completa de reportes registrados. De esta
+manera, es posible visualizar todos los reportes almacenados
+mientras el servidor permanece en ejecución. Si el servidor
+se reinicia, la lista vuelve a quedar vacía porque los 
+datos se guardan únicamente en memoria.
